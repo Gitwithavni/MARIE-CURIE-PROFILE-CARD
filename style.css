@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* MAIN BACKGROUND */
+#main {
+    width: 100%;
+    min-height: 100vh;
+    background: purple;
+    padding: 35px 50px;
+    display: flex;
+    align-items: center;
+}
+
+/* MAIN GRID LAYOUT */
+#container {
+    width: 100%;
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+/* LEFT AND RIGHT EXPERIMENTS */
+#left-experiments,
+#right-experiments {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+/* EXPERIMENT BOXES */
+.experiment {
+    width: 100%;
+    min-height: 145px;
+    background: #E8DDF5;
+    border-radius: 15px;
+    padding: 18px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+
+    transition: 0.3s ease;
+}
+
+.experiment h2 {
+    color: #21183d;
+    font-size: 19px;
+}
+
+.experiment p {
+    color: #51445E;
+    font-size: 13px;
+}
+
+/* EXPERIMENT HOVER */
+.experiment:hover {
+    transform: translateY(-6px);
+    background:  #7546A8;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* MORE BUTTON */
+.experiment button {
+    padding: 8px 18px;
+    background: #21183d;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.experiment button:hover {
+    background: #7546A8;
+    transform: scale(1.05);
+}
+
+/* PROFILE CARD */
+#profile-card {
+    background: lavender;
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* PROFILE IMAGE */
+#profile-image {
+    width: 115px;
+    height: 115px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/7/7e/Marie_Curie_c1920.jpg");
+
+    background-size: cover;
+    background-position: center;
+    border: 3px solid #D7C3EA;
+}
+
+/* PROFILE HEADING */
+#profile-card h1 {
+    color: #21183d;
+    font-size: 30px;
+    margin-bottom: 18px;
+    letter-spacing: 2px;
+}
+
+/* PROFILE DESCRIPTION */
+#profile-card p {
+    color: #51445E;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* EXPLORE BUTTON */
+#profile-card button {
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: #21183d;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#profile-card button:hover {
+    background: #7546A8;
+    transform: scale(1.05);
+}
+
+/* TABLET RESPONSIVE */
+@media (max-width: 800px) {
+
+    #main {
+        padding: 20px;
+    }
+
+    #container {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    #profile-card {
+        grid-column: 1 / -1;
+        grid-row: 1;
+    }
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 500px) {
+
+    #container {
+        grid-template-columns: 1fr;
+    }
+
+    #profile-card {
+        grid-column: auto;
+    }
+
+    #profile-card h1 {
+        font-size: 25px;
+    }
+
+    #left-experiments,
+    #right-experiments {
+        gap: 15px;
+    }
+}
