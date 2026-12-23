@@ -1,3 +1,5 @@
+
+
 * {
     margin: 0;
     padding: 0;
@@ -10,77 +12,71 @@ html, body {
     font-family: 'Segoe UI', sans-serif;
 }
 
-/* MAIN BACKGROUND */
 #main {
     width: 100%;
     min-height: 100vh;
     background: purple;
-    padding: 35px 50px;
+    padding: 45px 4%;
     display: flex;
     align-items: center;
 }
 
-/* MAIN GRID LAYOUT */
 #container {
     width: 100%;
-    max-width: 1250px;
+    max-width: 1500px;
     margin: auto;
     display: grid;
     grid-template-columns: 1fr 1.5fr 1fr;
-    gap: 55px;
+    gap: 40px;
     align-items: center;
 }
 
-/* LEFT AND RIGHT EXPERIMENTS */
 #left-experiments,
 #right-experiments {
     display: flex;
     flex-direction: column;
-    gap: 35px;
+    gap: 30px;
 }
 
-/* EXPERIMENT BOXES */
 .experiment {
     width: 100%;
-    min-height: 145px;
+    min-height: 175px;
     background: #E8DDF5;
-    border-radius: 15px;
-    padding: 18px;
+    border-radius: 18px;
+    padding: 25px;
 
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
-    gap: 10px;
+    gap: 13px;
 
     transition: 0.3s ease;
 }
 
 .experiment h2 {
     color: #21183d;
-    font-size: 19px;
+    font-size: 22px;
 }
 
 .experiment p {
     color: #51445E;
-    font-size: 13px;
+    font-size: 15px;
 }
 
-/* EXPERIMENT HOVER */
 .experiment:hover {
     transform: translateY(-6px);
-    background:  #7546A8;
+    background: #7546A8;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
 }
 
-/* MORE BUTTON */
 .experiment button {
-    padding: 8px 18px;
+    padding: 10px 22px;
     background: #21183d;
     color: white;
     border: none;
     border-radius: 20px;
-    font-size: 12px;
+    font-size: 13px;
     cursor: pointer;
     transition: 0.3s ease;
 }
@@ -90,53 +86,48 @@ html, body {
     transform: scale(1.05);
 }
 
-/* PROFILE CARD */
 #profile-card {
     background: lavender;
-    padding: 30px;
-    border-radius: 25px;
+    padding: 45px 35px;
+    border-radius: 28px;
     text-align: center;
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
 }
 
-/* PROFILE IMAGE */
 #profile-image {
-    width: 115px;
-    height: 115px;
-    margin: 0 auto 20px;
+    width: 145px;
+    height: 145px;
+    margin: 0 auto 22px;
     border-radius: 50%;
 
     background-image: url("https://upload.wikimedia.org/wikipedia/commons/7/7e/Marie_Curie_c1920.jpg");
 
     background-size: cover;
     background-position: center;
-    border: 3px solid #D7C3EA;
+    border: 4px solid #D7C3EA;
 }
 
-/* PROFILE HEADING */
 #profile-card h1 {
     color: #21183d;
-    font-size: 30px;
-    margin-bottom: 18px;
+    font-size: 36px;
+    margin-bottom: 20px;
     letter-spacing: 2px;
 }
 
-/* PROFILE DESCRIPTION */
 #profile-card p {
     color: #51445E;
-    font-size: 15px;
+    font-size: 16px;
     line-height: 1.8;
 }
 
-/* EXPLORE BUTTON */
 #profile-card button {
-    margin-top: 25px;
-    padding: 12px 30px;
+    margin-top: 28px;
+    padding: 14px 35px;
     background: #21183d;
     color: white;
     border: none;
     border-radius: 25px;
-    font-size: 14px;
+    font-size: 15px;
     font-weight: bold;
     cursor: pointer;
     transition: 0.3s ease;
@@ -147,41 +138,69 @@ html, body {
     transform: scale(1.05);
 }
 
-/* TABLET RESPONSIVE */
-@media (max-width: 800px) {
+@media (max-width: 900px) {
 
     #main {
-        padding: 20px;
+        padding: 30px 4%;
     }
 
     #container {
         grid-template-columns: 1fr 1fr;
-        gap: 20px;
+        gap: 22px;
     }
 
     #profile-card {
         grid-column: 1 / -1;
         grid-row: 1;
     }
+
+    .experiment {
+        min-height: 155px;
+    }
 }
 
-/* MOBILE RESPONSIVE */
-@media (max-width: 500px) {
+@media (max-width: 550px) {
+
+    #main {
+        padding: 25px 15px;
+    }
 
     #container {
         grid-template-columns: 1fr;
+        gap: 20px;
     }
 
     #profile-card {
         grid-column: auto;
+        grid-row: auto;
+        padding: 30px 20px;
+    }
+
+    #profile-image {
+        width: 120px;
+        height: 120px;
     }
 
     #profile-card h1 {
-        font-size: 25px;
+        font-size: 27px;
+    }
+
+    #profile-card p {
+        font-size: 14px;
     }
 
     #left-experiments,
     #right-experiments {
         gap: 15px;
     }
+
+    .experiment {
+        min-height: 140px;
+        padding: 20px;
+    }
+
+    .experiment h2 {
+        font-size: 19px;
+    }
 }
+
