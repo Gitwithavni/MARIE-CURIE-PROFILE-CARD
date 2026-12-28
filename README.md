@@ -1,6 +1,6 @@
 
 # Marie Curie – Profile Card
-https://github.com/Gitwithavni/MARIE-CURIE-PROFILE-CARD.git
+https://gitwithavni.github.io/MARIE-CURIE-PROFILE-CARD/
 
 A creative and elegant profile card dedicated to Marie Curie, one of the most influential scientists in history.
 
